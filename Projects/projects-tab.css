@@ -23,6 +23,16 @@ body{
 .project-section{
     width: 100%;
 }
+.project-section .cards-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr));
+    grid-auto-rows: 1fr;
+    justify-items: center;
+    align-items: stretch;
+}
+.project-section .cards > a:first-child{
+    width: 100%;
+}
 .project-section:first-of-type{
     padding-top: 90px;
 }
